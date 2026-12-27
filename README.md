@@ -1,6 +1,6 @@
 <div align="center">
 
-![PRTG NOC Monitoring Lab](https://capsule-render.vercel.app/api?type=waving&color=0:04302b,50:0f7a5c,100:7ac143&height=270&section=header&text=PRTG%20NOC%20Monitoring%20Lab&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=VyOS%20%7C%20SNMPv2c%20%7C%20Email%20Alerts%20%7C%20Link-Failure%20Test&descSize=20&descAlignY=62&animation=fadeIn)
+![PRTG NOC Monitoring Lab](https://capsule-render.vercel.app/api?type=waving&color=0:04302b,50:0f7a5c,100:7ac143&height=270&section=header&text=PRTG%20NOC%20Monitoring%20&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=VyOS%20%7C%20SNMPv2c%20%7C%20Email%20Alerts%20%7C%20Link-Failure%20Test&descSize=20&descAlignY=62&animation=fadeIn)
 
 ![PRTG](https://img.shields.io/badge/PRTG-26.4.126.1836-0f7a5c?style=for-the-badge&labelColor=2b2b2b) ![VMware](https://img.shields.io/badge/VMWARE-WORKSTATION_PRO_17.6.4-607078?style=for-the-badge&logo=vmware&logoColor=white&labelColor=2b2b2b) ![VyOS](https://img.shields.io/badge/VYOS-2026.12.07_ROLLING-04302b?style=for-the-badge&labelColor=2b2b2b) ![SNMP](https://img.shields.io/badge/SNMP-V2C_READ--ONLY-2e7d32?style=for-the-badge&labelColor=2b2b2b)
 
