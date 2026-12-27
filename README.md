@@ -14,12 +14,6 @@
 |:---:|:---:|:---:|:---:|
 | 2 (R1 and SW1) | 7 | 1 Down + 1 recovery | about 930 Mbit/s, 0 retransmits |
 
-<div align="center">
-
-<a href="#sec-01">01 Design</a> · <a href="#sec-02">02 Data link</a> · <a href="#sec-03">03 SNMP</a> · <a href="#sec-04">04 PRTG</a> · <a href="#sec-05">05 Email</a> · <a href="#sec-06">06 Failure test</a> · <a href="#sec-07">07 iperf3</a><br>
-<a href="#sec-08">08 Evidence ledger</a> · <a href="#sec-09">09 Troubleshooting</a> · <a href="#sec-10">10 Honest limits</a> · <a href="#sec-11">11 Files</a> · <a href="#sec-12">12 Re-run</a> · <a href="#sec-13">13 Skills</a>
-
-</div>
 
 ---
 
