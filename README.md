@@ -395,8 +395,6 @@ One line per claim: what shows it, and how far it goes.
 | A link failure turns the traffic sensor red while pings stay green | Figure 14 | ✅ Shown |
 | One Down email and one recovery email | Figures 16, 18, 20 | ✅ Shown |
 | The group trigger (60 s) is configured | Figure 09 | 🟡 Setting shown, exact timing not verified |
-| Root's 600 s trigger was suppressed | None. The outage was only about 10 minutes | ❌ Not shown |
-| SW1 also sees the break | SW1's eth1 sensor stayed green (Figure 14) | ❌ Not shown |
 | The saved config has no `disable` line | Config check in section 06 | ✅ Shown for R1 today |
 | iperf3 about 930 Mbit/s, 0 retransmits | Figure 21 | ✅ Shown |
 | Six SNMP sensors went grey | Cause not determined | ❌ Not explained |
