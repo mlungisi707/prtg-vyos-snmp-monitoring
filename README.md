@@ -1,10 +1,10 @@
 <div align="center">
 
-![PRTG NOC Monitoring Lab](https://capsule-render.vercel.app/api?type=waving&color=0:04302b,50:0f7a5c,100:7ac143&height=270&section=header&text=PRTG%20NOC%20Monitoring%20&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=VyOS%20%7C%20SNMPv2c%20%7C%20Email%20Alerts%20%7C%20Link-Failure%20Test&descSize=20&descAlignY=62&animation=fadeIn)
+![PRTG NOC Monitoring Lab](https://capsule-render.vercel.app/api?type=waving&color=0:052e16,50:15803d,100:22c55e&height=270&section=header&text=PRTG%20NOC%20Monitoring%20Lab&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=VyOS%20%7C%20SNMPv2c%20%7C%20Email%20Alerts%20%7C%20Link-Failure%20Test&descSize=20&descAlignY=62&animation=fadeIn)
 
-![PRTG](https://img.shields.io/badge/PRTG-26.4.126.1836-0f7a5c?style=for-the-badge&labelColor=04302b) ![VMware](https://img.shields.io/badge/VMWARE-WORKSTATION_PRO_17.6.4-15803d?style=for-the-badge&logo=vmware&logoColor=white&labelColor=04302b) ![VyOS](https://img.shields.io/badge/VYOS-2026.12.07_ROLLING-2e7d32?style=for-the-badge&labelColor=04302b) ![SNMP](https://img.shields.io/badge/SNMP-V2C_READ--ONLY-4a9a3a?style=for-the-badge&labelColor=04302b)
+![PRTG](https://img.shields.io/badge/PRTG-26.4.126.1836-15803d?style=for-the-badge&labelColor=052e16) ![VMware](https://img.shields.io/badge/VMWARE-WORKSTATION_PRO_17.6.4-15803d?style=for-the-badge&logo=vmware&logoColor=white&labelColor=052e16) ![VyOS](https://img.shields.io/badge/VYOS-2026.12.07_ROLLING-166534?style=for-the-badge&labelColor=052e16) ![SNMP](https://img.shields.io/badge/SNMP-V2C_READ--ONLY-16a34a?style=for-the-badge&labelColor=052e16)
 
-![Alerts](https://img.shields.io/badge/ALERTS-GMAIL_SMTP_RELAY-15803d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=04302b) ![Test](https://img.shields.io/badge/TEST-LINK_FAILURE_%2B_RECOVERY-4a9a3a?style=for-the-badge&labelColor=04302b) ![iperf3](https://img.shields.io/badge/IPERF3-ABOUT_930_MBIT%2FS-65a30d?style=for-the-badge&labelColor=04302b) ![Evidence](https://img.shields.io/badge/EVIDENCE-SCREENSHOTS_%2B_LOGS_%2B_EMAILS-7ac143?style=for-the-badge&labelColor=04302b)
+![Alerts](https://img.shields.io/badge/ALERTS-GMAIL_SMTP_RELAY-15803d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=052e16) ![Test](https://img.shields.io/badge/TEST-LINK_FAILURE_%2B_RECOVERY-16a34a?style=for-the-badge&labelColor=052e16) ![iperf3](https://img.shields.io/badge/IPERF3-ABOUT_930_MBIT%2FS-16a34a?style=for-the-badge&labelColor=052e16) ![Evidence](https://img.shields.io/badge/EVIDENCE-SCREENSHOTS_%2B_LOGS_%2B_EMAILS-22c55e?style=for-the-badge&labelColor=052e16)
 
 </div>
 
@@ -21,7 +21,7 @@
 
 ## 01 · 🧭 Network design
 
-![NETWORK DESIGN](https://img.shields.io/badge/NETWORK_DESIGN-0f7a5c?style=for-the-badge)
+![NETWORK DESIGN](https://img.shields.io/badge/NETWORK_DESIGN-15803d?style=for-the-badge)
 
 Two VyOS virtual machines run on VMware Workstation. **R1** is the router. **SW1** is a switch-style device with a bridge. PRTG runs on the Windows laptop and watches both over a management link.
 
@@ -104,7 +104,7 @@ Before adding PRTG, I checked the data link by hand. SW1 shows `eth1` inside `br
 
 ## 03 · 📡 SNMP setup
 
-![SNMP SETUP](https://img.shields.io/badge/SNMP_SETUP-2e7d32?style=for-the-badge)
+![SNMP SETUP](https://img.shields.io/badge/SNMP_SETUP-166534?style=for-the-badge)
 
 SNMPv2c is **read-only**. It only accepts requests from the management network and only listens on each device's management address. The secret value is kept in PRTG (group `VyOS-Lab` credentials). It is **not** in this repo. The configs use `<REDACTED>`.
 
@@ -142,7 +142,7 @@ SNMPv2c sends its secret in clear text. That is fine for a closed lab, but not f
 
 ## 04 · 🖥️ PRTG design
 
-![PRTG DESIGN](https://img.shields.io/badge/PRTG_DESIGN-4a9a3a?style=for-the-badge)
+![PRTG DESIGN](https://img.shields.io/badge/PRTG_DESIGN-16a34a?style=for-the-badge)
 
 PRTG Network Monitor 26.4.126.1836 runs at `http://127.0.0.1` with the Local Probe, on the free tier (100 sensors). Group `VyOS-Lab` sits under the Local Probe and holds the devices R1 and SW1.
 
@@ -189,7 +189,7 @@ The group is set to "Only use the notification triggers defined above". I saved 
 
 ## 05 · 📧 Email alerts
 
-![EMAIL ALERTS](https://img.shields.io/badge/EMAIL_ALERTS-65a30d?style=for-the-badge)
+![EMAIL ALERTS](https://img.shields.io/badge/EMAIL_ALERTS-16a34a?style=for-the-badge)
 
 PRTG direct delivery failed with **"Can not connect to MX servers"**. Ports 25 and 587 and DNS worked from the laptop, so the cause is **not explained**. I switched to an SMTP relay.
 
@@ -236,7 +236,7 @@ The first app password was exposed by mistake. I deleted it and made a new one. 
 
 ## 06 · 🔥 Controlled failure test
 
-![FAILURE TEST](https://img.shields.io/badge/CONTROLLED_FAILURE_TEST-04302b?style=for-the-badge)
+![FAILURE TEST](https://img.shields.io/badge/CONTROLLED_FAILURE_TEST-052e16?style=for-the-badge)
 
 **Question:** if the data link goes down but both devices stay up, will PRTG show it and send an email?
 
@@ -344,7 +344,7 @@ The second command prints only 6 lines after the match, so it stops at `sg`.
 
 ## 07 · 🚀 Throughput test
 
-![THROUGHPUT](https://img.shields.io/badge/THROUGHPUT_IPERF3-65a30d?style=for-the-badge)
+![THROUGHPUT](https://img.shields.io/badge/THROUGHPUT_IPERF3-16a34a?style=for-the-badge)
 
 An iperf3 server runs on R1 and the client runs on SW1, over the data link. The result was about **930 Mbit/s with 0 retransmits** in a 180 s run. Both VMs share one laptop, so this measures the virtual link, not real hardware.
 
@@ -374,7 +374,7 @@ iperf3 -c 10.10.10.1 -t 180
 
 ## 08 · 🧾 Evidence ledger
 
-![EVIDENCE LEDGER](https://img.shields.io/badge/EVIDENCE_LEDGER-04302b?style=for-the-badge)
+![EVIDENCE LEDGER](https://img.shields.io/badge/EVIDENCE_LEDGER-052e16?style=for-the-badge)
 
 One line per claim: what shows it, and how far it goes.
 
@@ -399,7 +399,7 @@ One line per claim: what shows it, and how far it goes.
 
 ## 09 · 🛠️ Troubleshooting from symptoms
 
-![TROUBLESHOOTING](https://img.shields.io/badge/TROUBLESHOOTING-0f7a5c?style=for-the-badge)
+![TROUBLESHOOTING](https://img.shields.io/badge/TROUBLESHOOTING-15803d?style=for-the-badge)
 
 Every row is a real problem from this lab.
 
@@ -448,7 +448,7 @@ What this lab does **not** show.
 
 ## 11 · 📁 Config files
 
-![CONFIG FILES](https://img.shields.io/badge/CONFIG_FILES-4a9a3a?style=for-the-badge)
+![CONFIG FILES](https://img.shields.io/badge/CONFIG_FILES-16a34a?style=for-the-badge)
 
 ```text
 prtg-vyos-snmp-monitoring/
@@ -471,7 +471,7 @@ prtg-vyos-snmp-monitoring/
 
 ## 12 · 🧪 Re-run the tests
 
-![RE-RUN](https://img.shields.io/badge/RE--RUN_THE_TESTS-04302b?style=for-the-badge)
+![RE-RUN](https://img.shields.io/badge/RE--RUN_THE_TESTS-052e16?style=for-the-badge)
 
 Use SSH from Windows PowerShell. It is more reliable than the VM console for commands with a pipe.
 
@@ -530,7 +530,7 @@ iperf3 -c 10.10.10.1 -t 180
 
 ## 13 · 🎓 Skills shown
 
-![SKILLS SHOWN](https://img.shields.io/badge/SKILLS_SHOWN-65a30d?style=for-the-badge)
+![SKILLS SHOWN](https://img.shields.io/badge/SKILLS_SHOWN-16a34a?style=for-the-badge)
 
 | Skill | Where it shows |
 |---|---|
@@ -548,6 +548,6 @@ iperf3 -c 10.10.10.1 -t 180
 
 <div align="center">
 
-![Built and tested by Mlungisi](https://capsule-render.vercel.app/api?type=waving&color=0:04302b,50:0f7a5c,100:7ac143&height=230&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=36&fontColor=ffffff&fontAlignY=62&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20PRTG%20%2B%20VyOS%20SNMP%20Monitoring%20Lab&descSize=15&descAlignY=80)
+![Built and tested by Mlungisi](https://capsule-render.vercel.app/api?type=waving&color=0:052e16,50:15803d,100:22c55e&height=230&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=36&fontColor=ffffff&fontAlignY=62&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20PRTG%20%2B%20VyOS%20SNMP%20Monitoring%20&descSize=15&descAlignY=80)
 
 </div>
